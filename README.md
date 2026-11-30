@@ -1,5 +1,5 @@
 # Student-club-event-management
-# 🎓 Student Club Event Management
+
 
 ## 📌 About the Project
 
@@ -97,7 +97,7 @@ Open the `index.html` file in your web browser.
 **Project Type:** Web Development Project
 
 **Live Website:**
-
+https://github.com/its-me-hassan/Student-club-event-management
 
 ---
 
