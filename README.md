@@ -94,7 +94,7 @@ Open the `index.html` file in your web browser.
 
 **Project Name:** Student Club Event Management
 
-**Project Type:** Web Development Project
+**Project :** https://github.com/its-me-hassan/Student-club-event-management
 
 **Live Website:**
 https://github.com/its-me-hassan/Student-club-event-management
