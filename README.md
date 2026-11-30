@@ -94,10 +94,10 @@ Open the `index.html` file in your web browser.
 
 **Project Name:** Student Club Event Management
 
-**Project :** https://github.com/its-me-hassan/Student-club-event-management
+**Project :** https://live-url-link.netlify.app/
 
 **Live Website:**
-https://github.com/its-me-hassan/Student-club-event-management
+https://live-url-link.netlify.app/
 
 ---
 
@@ -111,7 +111,7 @@ B.Tech - Computer Science and Engineering
 
 - GitHub: [@its-me-hassan](https://github.com/its-me-hassan)
 - Project: Student Club Event Management
-- Live Website: https://github.com/its-me-hassan/Student-club-event-management
+- Live Website: https://live-url-link.netlify.app/
 
 ---
 
