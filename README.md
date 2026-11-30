@@ -111,7 +111,7 @@ B.Tech - Computer Science and Engineering
 
 - GitHub: [@its-me-hassan](https://github.com/its-me-hassan)
 - Project: Student Club Event Management
-- Live Website: 
+- Live Website: https://github.com/its-me-hassan/Student-club-event-management
 
 ---
 
