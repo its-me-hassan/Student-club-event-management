@@ -102,3 +102,19 @@ https://github.com/its-me-hassan/Student-club-event-management
 ---
 
 ⭐ Thank you for visiting Student Club Event Management!
+
+## 👨‍💻 Developer
+
+**Hassan Raza**
+
+B.Tech - Computer Science and Engineering
+
+- GitHub: [@its-me-hassan](https://github.com/its-me-hassan)
+- Project: Student Club Event Management
+- Live Website: 
+
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
+
+Built with ❤️ to make campus life better.
